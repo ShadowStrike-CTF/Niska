@@ -1,6 +1,6 @@
 # Niška
 
-Forensic review platform. Part of the Strategos Suite.
+Strategos tool. Coming soon.
 
 GitHub: https://github.com/ShadowStrike-CTF/niska
 
